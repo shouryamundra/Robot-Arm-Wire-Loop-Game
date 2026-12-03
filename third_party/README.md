@@ -1,0 +1,2 @@
+Fast-FoundationStereo (NVIDIA, github.com/NVlabs/Fast-FoundationStereo) code with weights: `Fast-FoundationStereo/weights/fast/model_best_bp2_serialize.pth` (+ a copy in `ffs_weights_dl/`). Hard links to `/home/aruw/Documents/robot_data/ffs/`.
+Used by `src/squiggle/stereo/ffs.py` (needs `uv sync --extra ffs`, a CUDA GPU). The existing working environment with torch is `/home/aruw/Documents/robot_data/ffs/venv`.

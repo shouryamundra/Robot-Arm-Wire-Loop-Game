@@ -1,0 +1,170 @@
+[
+ {
+  "path": "data/recordings/d405/comp",
+  "key": "recordings/d405/comp",
+  "camera": "RealSense D405",
+  "rod": "comp",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.01798570156097412,
+  "has_ffs_depth": true,
+  "note": "comp rod (matches the rod STL), D405"
+ },
+ {
+  "path": "data/recordings/d405/helix",
+  "key": "recordings/d405/helix",
+  "camera": "RealSense D405",
+  "rod": "helix",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.01798570156097412,
+  "has_ffs_depth": true,
+  "note": "helix rod, front view, D405 upright"
+ },
+ {
+  "path": "data/recordings/d405/helix_take2",
+  "key": "recordings/d405/helix_take2",
+  "camera": "RealSense D405",
+  "rod": "helix",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.01798570156097412,
+  "has_ffs_depth": false,
+  "note": "helix rod, second take, D405"
+ },
+ {
+  "path": "data/recordings/d405/line",
+  "key": "recordings/d405/line",
+  "camera": "RealSense D405",
+  "rod": "line",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.01798570156097412,
+  "has_ffs_depth": true,
+  "note": "straight rod: model-free straightness check, D405"
+ },
+ {
+  "path": "data/recordings/d435/comp",
+  "key": "recordings/d435/comp",
+  "camera": "RealSense D435",
+  "rod": "comp",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.0498884916305542,
+  "has_ffs_depth": true,
+  "note": "comp rod (matches the rod STL), D435"
+ },
+ {
+  "path": "data/recordings/d435/helix",
+  "key": "recordings/d435/helix",
+  "camera": "RealSense D435",
+  "rod": "helix",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.0498884916305542,
+  "has_ffs_depth": true,
+  "note": "helix rod, D435 upright"
+ },
+ {
+  "path": "data/recordings/d435/line",
+  "key": "recordings/d435/line",
+  "camera": "RealSense D435",
+  "rod": "line",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.0498884916305542,
+  "has_ffs_depth": true,
+  "note": "straight rod, D435"
+ },
+ {
+  "path": "data/recordings_side/d405/comp_side",
+  "key": "recordings_side/d405/comp_side",
+  "camera": "RealSense D405",
+  "rod": "comp_side",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.01798570156097412,
+  "has_ffs_depth": true,
+  "note": "D405 comp rod, camera to the side (matches the rod STL)"
+ },
+ {
+  "path": "data/recordings_side/d405/side_test",
+  "key": "recordings_side/d405/side_test",
+  "camera": "RealSense D405",
+  "rod": "side_test",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.01798570156097412,
+  "has_ffs_depth": true,
+  "note": "D405 helix, camera to the side of the rod"
+ },
+ {
+  "path": "data/recordings_side/d435/side_test",
+  "key": "recordings_side/d435/side_test",
+  "camera": "RealSense D435",
+  "rod": "side_test",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.0498884916305542,
+  "has_ffs_depth": true,
+  "note": "D435 aimed at the ceiling: useless"
+ },
+ {
+  "path": "data/recordings_side/d435/tilt_test",
+  "key": "recordings_side/d435/tilt_test",
+  "camera": "RealSense D435",
+  "rod": "tilt_test",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.0498884916305542,
+  "has_ffs_depth": true,
+  "note": "D435 rolled ~90 deg, camera moving: bad"
+ },
+ {
+  "path": "data/recordings_side/d435/tilt_test2",
+  "key": "recordings_side/d435/tilt_test2",
+  "camera": "RealSense D435",
+  "rod": "tilt_test2",
+  "frames": 30,
+  "size": [
+   1280,
+   720
+  ],
+  "baseline_m": 0.0498884916305542,
+  "has_ffs_depth": true,
+  "note": "D435 rolled ~90 deg, camera still: good (helix rod)"
+ }
+]
