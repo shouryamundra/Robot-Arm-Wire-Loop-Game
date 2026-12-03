@@ -1,0 +1,30 @@
+[project]
+name = "squiggle"
+version = "0.1.0"
+description = "Perception + trajectory for taking the ARC donut off an unknown zig-zag pole from RealSense/stereo depth"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "opencv-python-headless>=4.8",
+]
+
+[project.optional-dependencies]
+# Fast-FoundationStereo (disparity from the IR pair). Versions match the working workstation env (torch 2.11).
+ffs = ["torch>=2.4", "torchvision", "timm", "einops", "omegaconf", "huggingface_hub", "PyYAML", "scikit-image", "imageio"]
+# live capture; the system python on the workstation also has it
+realsense = ["pyrealsense2"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+squiggle = "squiggle.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
